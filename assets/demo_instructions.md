@@ -14,6 +14,6 @@ Suggested demo steps:
    - negative prompt
    - used seed
    - generated image
-6. Save the final submission screenshot or video as `314831003_HW7.png` or `314831003_HW7.mp4`.
+6. Save the final submission screenshot or video as `<StudentID>_HW7.png` or `<StudentID>_HW7.mp4`.
 
 Generated images are saved automatically in `outputs/` during local execution.

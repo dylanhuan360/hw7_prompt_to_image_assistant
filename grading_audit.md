@@ -20,7 +20,7 @@ This file records the final strict review before HW7 submission.
 
 The only remaining manual task is to create the actual submission demo file:
 
-- `314831003_HW7.txt` containing the GitHub repo link
-- `314831003_HW7.png` or `314831003_HW7.mp4` showing the running app
+- `<StudentID>_HW7.txt` containing the GitHub repo link
+- `<StudentID>_HW7.png` or `<StudentID>_HW7.mp4` showing the running app
 
-The student ID has already been filled in as `314831003`.
+Replace `<StudentID>` with your own student ID.

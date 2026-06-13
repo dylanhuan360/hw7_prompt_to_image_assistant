@@ -1,10 +1,10 @@
 # HW7 Submission Checklist
 
-Before submitting, use the filenames below with student ID `314831003`.
+Before submitting, replace `<StudentID>` with your own student ID in the filenames below.
 
 ## Required Submission Files
 
-- [ ] `314831003_HW7.txt`
+- [ ] `<StudentID>_HW7.txt`
 
   This TXT file should contain the public GitHub repository link for this project.
 
@@ -14,24 +14,24 @@ Before submitting, use the filenames below with student ID `314831003`.
   https://github.com/<your-github-username>/hw7_prompt_to_image_assistant
   ```
 
-- [ ] `314831003_HW7.<ext>`
+- [ ] `<StudentID>_HW7.<ext>`
 
   This should be the App demonstration material. Use either a short video or a screenshot.
 
   Accepted examples:
 
   ```text
-  314831003_HW7.mp4
-  314831003_HW7.png
+  <StudentID>_HW7.mp4
+  <StudentID>_HW7.png
   ```
 
-## Student ID Filename Check
+## Places To Replace StudentID
 
-The student ID has already been filled in as `314831003` for:
+Replace `<StudentID>` with your actual student ID in:
 
-- `314831003_HW7.txt`
-- `314831003_HW7.mp4`, if submitting a video
-- `314831003_HW7.png`, if submitting a screenshot
+- `<StudentID>_HW7.txt`
+- `<StudentID>_HW7.mp4`, if submitting a video
+- `<StudentID>_HW7.png`, if submitting a screenshot
 
 ## Final Local Check
 

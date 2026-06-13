@@ -176,13 +176,13 @@ For HW7 submission, run the Gradio app and capture either a screenshot or a shor
 Suggested output filename for submission:
 
 ```text
-314831003_HW7.png
+<StudentID>_HW7.png
 ```
 
 or:
 
 ```text
-314831003_HW7.mp4
+<StudentID>_HW7.mp4
 ```
 
 Additional demo guidance is included in `assets/demo_instructions.md`.
