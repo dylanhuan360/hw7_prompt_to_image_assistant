@@ -128,7 +128,7 @@ This project was developed through an iterative Agent-assisted workflow.
 
 2. Project scaffolding
 
-   The user asked the Agent to create the project skeleton under `/root/workspace/huani/courses/deep_generative_models`. The Agent created `app.py`, `requirements.txt`, `README.md`, `workflow_log.md`, `assets/`, and `outputs/`, then created a new conda environment named `hw7_prompt_image`.
+   The user asked the Agent to create the project skeleton under the course project directory. The Agent created `app.py`, `requirements.txt`, `README.md`, `workflow_log.md`, `assets/`, and `outputs/`, then created a new conda environment named `hw7_prompt_image`.
 
 3. LLM prompt enhancer implementation
 
