@@ -1,0 +1,13 @@
+# Stable HW7 runtime tested with Python 3.10.
+# Torch 2.3.1 wheels are a safer CUDA 12.1-era choice for RTX 4090 systems
+# than unconstrained latest torch, which may require a newer NVIDIA driver.
+gradio==5.49.1
+torch==2.3.1
+torchvision==0.18.1
+diffusers==0.30.3
+transformers==4.44.2
+accelerate==0.34.2
+safetensors==0.4.5
+pillow==10.4.0
+python-dotenv==1.0.1
+openai==1.45.0
